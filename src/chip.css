@@ -1,0 +1,18 @@
+.jig-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--jig-space-3);
+	padding: 6px 10px;
+	border-radius: var(--jig-radius-xs);
+	font-size: var(--jig-text-sm);
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.jig-chip-paper {
+	background: var(--jig-paper-glass);
+}
+
+.jig-chip-fill {
+	background: var(--jig-fill-soft);
+}

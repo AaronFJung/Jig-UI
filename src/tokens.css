@@ -1,0 +1,95 @@
+@import '@fontsource/figtree/latin-500.css';
+@import '@fontsource/figtree/latin-600.css';
+
+:root {
+	--jig-ink: #1b1b1f;
+	--jig-paper: #fff;
+	--jig-muted: #6b6b73;
+	--jig-line: #e4e4e8;
+	--jig-fill: #e9e9ee;
+	--jig-fill-soft: #f1f1f3;
+	--jig-ink-dim: rgba(255, 255, 255, 0.65);
+	--jig-paper-glass: rgba(255, 255, 255, 0.85);
+	--jig-scrim: rgba(27, 27, 31, 0.35);
+	--jig-warn: #a35f00;
+	--jig-danger: #c4372d;
+
+	--jig-z-modal: 6;
+	--jig-z-status: 8;
+	--jig-z-toast: 9;
+
+	--jig-radius-pill: 999px;
+	--jig-radius-lg: 18px;
+	--jig-radius-md: 14px;
+	--jig-radius-sm: 12px;
+	--jig-radius-xs: 8px;
+
+	--jig-font: 'Figtree', system-ui, sans-serif;
+	--jig-weight: 500;
+	--jig-weight-strong: 600;
+	--jig-text-sm: 13px;
+	--jig-text: 15px;
+	--jig-text-lg: 18px;
+	--jig-text-xl: 22px;
+	--jig-text-2xl: 28px;
+	--jig-text-3xl: 48px;
+	--jig-text-control: 15px;
+	--jig-font-mono: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+	--jig-space-1: 4px;
+	--jig-space-2: 8px;
+	--jig-space-3: 12px;
+	--jig-space-4: 16px;
+	--jig-space-5: 24px;
+
+	--jig-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+	--jig-fast: 100ms;
+	--jig-base: 200ms;
+	--jig-slide: 250ms;
+	--jig-slow: 300ms;
+}
+
+.jig-display {
+	--jig-text-sm: clamp(14px, 1vw, 18px);
+	--jig-text: 16px;
+	--jig-text-lg: clamp(18px, 1.8vw, 30px);
+	--jig-text-xl: clamp(20px, 2.4vw, 44px);
+	--jig-text-2xl: clamp(28px, 3.2vw, 56px);
+	--jig-text-3xl: clamp(56px, 7vw, 136px);
+	--jig-text-control: clamp(16px, 1.6vw, 26px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	:root {
+		--jig-fast: 0ms;
+		--jig-base: 0ms;
+		--jig-slide: 0ms;
+		--jig-slow: 0ms;
+	}
+}
+
+.jig-icon {
+	flex: none;
+	width: 1.1em;
+	height: 1.1em;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.jig-fade {
+	transition: opacity var(--jig-fast) ease;
+}
+
+.jig-fade-out {
+	opacity: 0;
+}
+
+.jig-root,
+.jig-surface {
+	background: var(--jig-paper);
+	color: var(--jig-ink);
+	font: var(--jig-weight) var(--jig-text) / 1.4 var(--jig-font);
+}

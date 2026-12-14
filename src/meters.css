@@ -1,0 +1,214 @@
+.jig-meter-label {
+	color: var(--jig-muted);
+	font-size: var(--jig-text-sm);
+}
+
+.jig-meter-hint {
+	color: var(--jig-muted);
+	font-size: var(--jig-text-sm);
+}
+
+.jig-tone-ink {
+	color: var(--jig-ink);
+}
+
+.jig-tone-warn {
+	color: var(--jig-warn);
+}
+
+.jig-tone-danger {
+	color: var(--jig-danger);
+}
+
+.jig-readout {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
+
+.jig-readout-value {
+	display: flex;
+	align-items: baseline;
+	gap: 0.25em;
+	font-size: var(--jig-text-2xl);
+	font-weight: var(--jig-weight-strong);
+	font-variant-numeric: tabular-nums;
+	line-height: 1.15;
+	white-space: nowrap;
+}
+
+.jig-readout-unit {
+	color: var(--jig-muted);
+	font-size: 0.5em;
+	font-weight: var(--jig-weight);
+}
+
+.jig-sparkline {
+	display: block;
+	width: 100%;
+	overflow: visible;
+}
+
+.jig-sparkline-line {
+	fill: none;
+	stroke: var(--jig-ink);
+	stroke-width: 2;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+}
+
+.jig-sparkline-threshold {
+	stroke: var(--jig-line);
+	stroke-width: 1;
+	stroke-dasharray: 4 4;
+}
+
+.jig-axis {
+	display: flex;
+	flex-direction: column;
+	gap: var(--jig-space-1);
+	min-width: 0;
+}
+
+.jig-axis-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--jig-space-2);
+}
+
+.jig-axis-value {
+	font-size: var(--jig-text-sm);
+	font-variant-numeric: tabular-nums;
+}
+
+.jig-axis-track {
+	position: relative;
+	overflow: hidden;
+	border-radius: var(--jig-radius-pill);
+	background: var(--jig-fill-soft);
+}
+
+.jig-axis-horizontal .jig-axis-track {
+	height: 10px;
+}
+
+.jig-axis-vertical {
+	align-items: center;
+}
+
+.jig-axis-vertical .jig-axis-track {
+	width: 10px;
+	height: 120px;
+	flex: 1;
+}
+
+.jig-axis-fill {
+	position: absolute;
+	background: var(--jig-ink);
+	border-radius: var(--jig-radius-pill);
+}
+
+.jig-axis-horizontal .jig-axis-fill {
+	top: 0;
+	bottom: 0;
+}
+
+.jig-axis-vertical .jig-axis-fill {
+	left: 0;
+	right: 0;
+}
+
+.jig-axis-zero,
+.jig-axis-mark {
+	position: absolute;
+	background: var(--jig-muted);
+	opacity: 0.6;
+}
+
+.jig-axis-horizontal .jig-axis-zero,
+.jig-axis-horizontal .jig-axis-mark {
+	top: 0;
+	bottom: 0;
+	width: 2px;
+	margin-left: -1px;
+}
+
+.jig-axis-vertical .jig-axis-zero,
+.jig-axis-vertical .jig-axis-mark {
+	left: 0;
+	right: 0;
+	height: 2px;
+	margin-bottom: -1px;
+}
+
+.jig-axis-mark {
+	background: var(--jig-danger);
+	opacity: 1;
+}
+
+.jig-stick {
+	display: inline-flex;
+	flex-direction: column;
+	gap: var(--jig-space-2);
+}
+
+.jig-stick-pad {
+	display: block;
+	overflow: visible;
+}
+
+.jig-stick-bounds {
+	fill: var(--jig-fill-soft);
+	stroke: var(--jig-line);
+	stroke-width: 0.02;
+}
+
+.jig-stick-cross {
+	stroke: var(--jig-line);
+	stroke-width: 0.015;
+}
+
+.jig-stick-deadzone {
+	fill: var(--jig-fill);
+	stroke: var(--jig-muted);
+	stroke-width: 0.015;
+	stroke-dasharray: 0.05 0.05;
+}
+
+.jig-stick-arm {
+	stroke: var(--jig-ink);
+	stroke-width: 0.03;
+	opacity: 0.35;
+}
+
+.jig-stick-dot {
+	fill: var(--jig-ink);
+}
+
+.jig-stick-dot-dead {
+	fill: var(--jig-muted);
+}
+
+.jig-light {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 2.4em;
+	box-sizing: border-box;
+	padding: 0.35em 0.9em;
+	border-radius: var(--jig-radius-pill);
+	background: var(--jig-fill);
+	color: var(--jig-ink);
+	font-size: var(--jig-text-control);
+	font-weight: var(--jig-weight-strong);
+	white-space: nowrap;
+	transition: background var(--jig-fast) ease, color var(--jig-fast) ease;
+}
+
+.jig-light-on {
+	background: var(--jig-ink);
+	color: var(--jig-paper);
+	transition: none;
+}

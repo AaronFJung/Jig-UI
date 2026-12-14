@@ -1,0 +1,92 @@
+.jig-loading {
+	animation: jig-pulse 2s ease-in-out infinite;
+}
+
+@keyframes jig-pulse {
+	0%,
+	100% {
+		opacity: 0.25;
+	}
+	50% {
+		opacity: 1;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.jig-loading {
+		animation: none;
+		opacity: 0.6;
+	}
+}
+
+.jig-status {
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: var(--jig-space-3);
+	padding: var(--jig-space-5);
+	text-align: center;
+	background: var(--jig-paper);
+	color: var(--jig-ink);
+	transition: opacity var(--jig-base) ease;
+}
+
+.jig-status-page {
+	position: fixed;
+	inset: 0;
+	z-index: var(--jig-z-status);
+	pointer-events: none;
+}
+
+.jig-status-parent {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	pointer-events: none;
+}
+
+.jig-status-gone {
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity calc(var(--jig-base) * 2.5) ease, visibility 0s calc(var(--jig-base) * 2.5);
+}
+
+.jig-status-text,
+.jig-status-hint {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--jig-space-2);
+}
+
+.jig-status-headline {
+	font-size: var(--jig-text-3xl);
+	font-weight: var(--jig-weight-strong);
+	letter-spacing: 0.08em;
+	font-variant-numeric: tabular-nums;
+	line-height: 1.1;
+}
+
+.jig-status-text {
+	font-size: var(--jig-text-xl);
+	font-weight: var(--jig-weight-strong);
+}
+
+.jig-status-hint {
+	color: var(--jig-muted);
+	font-size: var(--jig-text-control);
+}
+
+.jig-status-text svg,
+.jig-status-hint svg {
+	flex: none;
+	width: 1.1em;
+	height: 1.1em;
+}
+
+.jig-status-action {
+	margin-top: var(--jig-space-1);
+	pointer-events: auto;
+}

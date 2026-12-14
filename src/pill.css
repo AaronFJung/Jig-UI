@@ -1,0 +1,48 @@
+.jig-pill {
+	flex: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.6em;
+	padding: 0.6em 1.4em;
+	border: 0;
+	border-radius: var(--jig-radius-pill);
+	background: var(--jig-ink);
+	color: var(--jig-paper);
+	font: inherit;
+	font-size: var(--jig-text-control);
+	font-weight: var(--jig-weight-strong);
+	line-height: 1.4;
+	white-space: nowrap;
+	cursor: pointer;
+	transition: opacity var(--jig-base) ease, transform var(--jig-fast) ease, background var(--jig-base) ease;
+}
+
+.jig-pill:active:not(:disabled) {
+	transform: scale(0.97);
+}
+
+.jig-pill:disabled {
+	opacity: 0.4;
+	cursor: default;
+}
+
+.jig-pill:focus-visible {
+	outline: 2px solid var(--jig-ink);
+	outline-offset: 2px;
+}
+
+.jig-pill svg {
+	flex: none;
+	width: 1.1em;
+	height: 1.1em;
+}
+
+.jig-pill .jig-chevron {
+	margin-inline: -0.275em;
+}
+
+.jig-pill-secondary {
+	background: var(--jig-fill);
+	color: var(--jig-ink);
+}

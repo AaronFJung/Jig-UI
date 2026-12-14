@@ -1,0 +1,46 @@
+.jig-toasts {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: calc(var(--jig-space-5) + env(safe-area-inset-bottom));
+	z-index: var(--jig-z-toast);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--jig-space-2);
+	background: none;
+	pointer-events: none;
+}
+
+.jig-toast {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6em;
+	padding: 0.6em 1.4em;
+	border-radius: var(--jig-radius-pill);
+	background: var(--jig-ink);
+	color: var(--jig-paper);
+	font-size: var(--jig-text-control);
+	font-weight: var(--jig-weight-strong);
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+	animation: jig-toast-in var(--jig-slide) var(--jig-ease) both;
+	transition: opacity var(--jig-base) ease, transform var(--jig-base) ease;
+}
+
+.jig-toast svg {
+	flex: none;
+	width: 1.1em;
+	height: 1.1em;
+}
+
+.jig-toast-leaving {
+	opacity: 0;
+	transform: translateY(8px);
+}
+
+@keyframes jig-toast-in {
+	from {
+		opacity: 0;
+		transform: translateY(12px);
+	}
+}

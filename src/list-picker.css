@@ -1,0 +1,34 @@
+.jig-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--jig-space-2);
+	min-height: 0;
+	overflow-y: auto;
+}
+
+.jig-list-option {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--jig-space-3);
+	padding: 0.7em 1.1em;
+	border: 0;
+	border-radius: var(--jig-radius-md);
+	background: var(--jig-fill-soft);
+	color: var(--jig-ink);
+	font: inherit;
+	font-size: var(--jig-text-control);
+	text-align: left;
+	cursor: pointer;
+	transition: background var(--jig-base) ease, color var(--jig-base) ease;
+}
+
+.jig-list-option:focus-visible {
+	outline: 2px solid var(--jig-ink);
+	outline-offset: 2px;
+}
+
+.jig-list-picked {
+	background: var(--jig-ink);
+	color: var(--jig-paper);
+}

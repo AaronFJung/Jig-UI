@@ -1,0 +1,30 @@
+.jig-panel {
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	gap: var(--jig-space-4);
+	padding: var(--jig-space-5);
+	border: 1px solid var(--jig-line);
+	border-radius: var(--jig-radius-lg);
+	background: var(--jig-paper);
+}
+
+.jig-panel-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--jig-space-3);
+}
+
+.jig-panel-title {
+	margin: 0;
+	font-size: var(--jig-text-lg);
+	font-weight: var(--jig-weight-strong);
+	line-height: 1.3;
+}
+
+.jig-panel-actions {
+	display: flex;
+	align-items: center;
+	gap: var(--jig-space-2);
+}

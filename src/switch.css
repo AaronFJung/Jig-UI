@@ -1,0 +1,72 @@
+.jig-switch-button {
+	display: inline-flex;
+	padding: 0;
+	border: 0;
+	background: none;
+	font-size: var(--jig-text-control);
+	cursor: pointer;
+}
+
+.jig-switch-button:disabled {
+	opacity: 0.4;
+	cursor: default;
+}
+
+.jig-switch-button:focus-visible {
+	outline: 2px solid var(--jig-ink);
+	outline-offset: 2px;
+	border-radius: var(--jig-radius-pill);
+}
+
+.jig-switch {
+	flex: none;
+	position: relative;
+	display: inline-block;
+	width: 2em;
+	height: 1.15em;
+	border-radius: var(--jig-radius-pill);
+	transition: background var(--jig-base) ease;
+}
+
+.jig-switch-thumb {
+	position: absolute;
+	top: 0.15em;
+	left: 0.15em;
+	width: 0.85em;
+	height: 0.85em;
+	border-radius: 50%;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+	transition: transform var(--jig-base) var(--jig-ease), background var(--jig-base) ease;
+}
+
+.jig-switch-on .jig-switch-thumb {
+	transform: translateX(0.85em);
+}
+
+.jig-switch-dark {
+	background: rgba(255, 255, 255, 0.28);
+}
+
+.jig-switch-dark .jig-switch-thumb {
+	background: var(--jig-paper);
+}
+
+.jig-switch-dark.jig-switch-on {
+	background: var(--jig-paper);
+}
+
+.jig-switch-dark.jig-switch-on .jig-switch-thumb {
+	background: var(--jig-ink);
+}
+
+.jig-switch-light {
+	background: var(--jig-fill);
+}
+
+.jig-switch-light .jig-switch-thumb {
+	background: var(--jig-paper);
+}
+
+.jig-switch-light.jig-switch-on {
+	background: var(--jig-ink);
+}

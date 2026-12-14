@@ -1,0 +1,150 @@
+.jig-segmented {
+	display: inline-flex;
+	gap: 2px;
+	padding: 3px;
+	border-radius: var(--jig-radius-pill);
+	background: var(--jig-fill);
+}
+
+.jig-segment {
+	padding: 0.45em 1.1em;
+	border: 0;
+	border-radius: var(--jig-radius-pill);
+	background: transparent;
+	color: var(--jig-ink);
+	font: inherit;
+	font-size: var(--jig-text-control);
+	font-weight: var(--jig-weight-strong);
+	white-space: nowrap;
+	cursor: pointer;
+	transition: background var(--jig-base) ease, color var(--jig-base) ease;
+}
+
+.jig-segment:disabled {
+	opacity: 0.4;
+	cursor: default;
+}
+
+.jig-segment:focus-visible,
+.jig-tab:focus-visible {
+	outline: 2px solid var(--jig-ink);
+	outline-offset: 2px;
+}
+
+.jig-segment-picked {
+	background: var(--jig-ink);
+	color: var(--jig-paper);
+	cursor: default;
+}
+
+.jig-tabs {
+	display: flex;
+	gap: var(--jig-space-5);
+	border-bottom: 1px solid var(--jig-line);
+	overflow-x: auto;
+	scrollbar-width: none;
+}
+
+.jig-tab {
+	position: relative;
+	padding: var(--jig-space-2) 0 var(--jig-space-3);
+	border: 0;
+	background: none;
+	color: var(--jig-muted);
+	font: inherit;
+	font-size: var(--jig-text-control);
+	font-weight: var(--jig-weight-strong);
+	white-space: nowrap;
+	cursor: pointer;
+	transition: color var(--jig-base) ease;
+}
+
+.jig-tab::after {
+	content: '';
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -1px;
+	height: 2px;
+	border-radius: 2px;
+	background: var(--jig-ink);
+	transform: scaleX(0);
+	transition: transform var(--jig-slide) var(--jig-ease);
+}
+
+.jig-tab-picked {
+	color: var(--jig-ink);
+}
+
+.jig-tab-picked::after {
+	transform: scaleX(1);
+}
+
+.jig-tab:disabled {
+	opacity: 0.4;
+	cursor: default;
+}
+
+.jig-slider {
+	display: flex;
+	flex-direction: column;
+	gap: var(--jig-space-2);
+	min-width: 0;
+}
+
+.jig-slider-input {
+	width: 100%;
+	height: 20px;
+	margin: 0;
+	background: none;
+	appearance: none;
+	cursor: pointer;
+}
+
+.jig-slider-input:disabled {
+	opacity: 0.4;
+	cursor: default;
+}
+
+.jig-slider-input::-webkit-slider-runnable-track {
+	height: 6px;
+	border-radius: var(--jig-radius-pill);
+	background: linear-gradient(to right, var(--jig-ink) var(--jig-slider-fill), var(--jig-fill) var(--jig-slider-fill));
+}
+
+.jig-slider-input::-moz-range-track {
+	height: 6px;
+	border-radius: var(--jig-radius-pill);
+	background: linear-gradient(to right, var(--jig-ink) var(--jig-slider-fill), var(--jig-fill) var(--jig-slider-fill));
+}
+
+.jig-slider-input::-webkit-slider-thumb {
+	width: 18px;
+	height: 18px;
+	margin-top: -6px;
+	border: 0;
+	border-radius: 50%;
+	background: var(--jig-paper);
+	box-shadow: 0 0 0 1px var(--jig-line), 0 1px 3px rgba(0, 0, 0, 0.25);
+	appearance: none;
+	transition: transform var(--jig-fast) ease;
+}
+
+.jig-slider-input::-moz-range-thumb {
+	width: 18px;
+	height: 18px;
+	border: 0;
+	border-radius: 50%;
+	background: var(--jig-paper);
+	box-shadow: 0 0 0 1px var(--jig-line), 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.jig-slider-input:active::-webkit-slider-thumb {
+	transform: scale(1.1);
+}
+
+.jig-slider-input:focus-visible {
+	outline: 2px solid var(--jig-ink);
+	outline-offset: 4px;
+	border-radius: var(--jig-radius-pill);
+}

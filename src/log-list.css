@@ -1,0 +1,62 @@
+.jig-log {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+	border-radius: var(--jig-radius-md);
+	background: var(--jig-fill-soft);
+}
+
+.jig-log-scroll {
+	flex: 1;
+	min-height: 0;
+	overflow-y: auto;
+	padding: var(--jig-space-3) var(--jig-space-4);
+	font-family: var(--jig-font-mono);
+	font-size: var(--jig-text-sm);
+	line-height: 1.5;
+	outline: none;
+}
+
+.jig-log-scroll:focus-visible {
+	box-shadow: inset 0 0 0 2px var(--jig-ink);
+	border-radius: var(--jig-radius-md);
+}
+
+.jig-log-row {
+	display: flex;
+	gap: var(--jig-space-3);
+}
+
+.jig-log-time {
+	flex: none;
+	color: var(--jig-muted);
+	font-variant-numeric: tabular-nums;
+}
+
+.jig-log-text {
+	min-width: 0;
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+}
+
+.jig-log-warn .jig-log-text {
+	color: var(--jig-warn);
+}
+
+.jig-log-error .jig-log-text {
+	color: var(--jig-danger);
+}
+
+.jig-log-empty {
+	color: var(--jig-muted);
+	font-family: var(--jig-font);
+}
+
+.jig-log-jump {
+	position: absolute;
+	right: var(--jig-space-3);
+	bottom: var(--jig-space-3);
+	font-size: var(--jig-text-sm);
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
