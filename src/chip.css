@@ -16,3 +16,8 @@
 .jig-chip-fill {
 	background: var(--jig-fill-soft);
 }
+
+.jig-chip-outline {
+	background: transparent;
+	border: 1px solid var(--jig-line);
+}

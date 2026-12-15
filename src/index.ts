@@ -1,5 +1,6 @@
 import './tokens.css'
 
+export { CheckIcon, LogIcon, InfoIcon, SettingsIcon, BluetoothIcon, CalibrateIcon, TrashIcon, LinkIcon, UsbIcon, PlayIcon } from './icons'
 export { Pill, type PillProps } from './Pill'
 export { Switch, TogglePill, type SwitchProps, type TogglePillProps } from './Switch'
 export { SelectPill, type SelectPillProps } from './SelectPill'

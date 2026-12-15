@@ -1,7 +1,7 @@
 import type { ComponentPropsWithRef } from 'react'
 import './meters.css'
 
-export type SparklineProps = Omit<ComponentPropsWithRef<'svg'>, 'children'> & {
+export type SparklineProps = Omit<ComponentPropsWithRef<'svg'>, 'children' | 'values'> & {
 	values: number[]
 	min?: number
 	max?: number

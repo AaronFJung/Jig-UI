@@ -115,6 +115,27 @@
 	bottom: 0;
 }
 
+/* A bar that grows from a zero line is square where it starts and rounded at its tip */
+.jig-axis-horizontal .jig-axis-fill[data-origin='start'] {
+	border-top-left-radius: 0;
+	border-bottom-left-radius: 0;
+}
+
+.jig-axis-horizontal .jig-axis-fill[data-origin='end'] {
+	border-top-right-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
+.jig-axis-vertical .jig-axis-fill[data-origin='start'] {
+	border-bottom-left-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
+.jig-axis-vertical .jig-axis-fill[data-origin='end'] {
+	border-top-left-radius: 0;
+	border-top-right-radius: 0;
+}
+
 .jig-axis-vertical .jig-axis-fill {
 	left: 0;
 	right: 0;

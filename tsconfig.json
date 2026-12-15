@@ -15,7 +15,8 @@
 		"noUnusedLocals": true,
 		"noUnusedParameters": true,
 		"erasableSyntaxOnly": true,
-		"noFallthroughCasesInSwitch": true
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedSideEffectImports": false
 	},
-	"include": ["src"]
+	"include": ["src", "playground", "vite.config.ts"]
 }

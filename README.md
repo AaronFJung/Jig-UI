@@ -186,3 +186,14 @@ npm install
 npm run typecheck
 npm run lint
 ```
+
+### Playground
+
+A live page for every component, token and hook, with knobs, states, code you can copy and a props table.
+
+```sh
+npm run dev                # open the URL it prints
+npm run build:playground   # static build in dist-playground/
+```
+
+It lives in `playground/` and imports straight from `src/`, so edits show up as you save. Each group of pages is one file in `playground/demos/`. The shared pieces (`Example`, the knobs, `jsx()` for snippets) are in `playground/kit.tsx`. To add a component, add a `Demo` to the right file. The sidebar picks it up. The playground isn't part of the package: `files` ships only `src`.
